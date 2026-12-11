@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AEROTRIP | Travel &amp; Tourism Campaign — The World Is Yours to Explore</title>
+  <meta name="description" content="Discover handpicked destinations, adventure trails and tropical getaways with AEROTRIP. Modern, accessible, experience-focused travel inspiration.">
+  <meta name="theme-color" content="#073B4C">
+
+  <!-- Open Graph. Replace og:image / og:url with absolute URLs of your live domain after deploying. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AEROTRIP | The World Is Yours to Explore">
+  <meta property="og:description" content="From breathtaking mountain escapes to peaceful tropical destinations, discover journeys that become unforgettable memories.">
+  <meta property="og:image" content="assets/images/og-image.png">
+  <meta property="og:image:alt" content="AEROTRIP — the world is yours to explore">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- Icon sprite (Lucide-style outlines, inlined: no icon CDN needed) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-logo" viewBox="0 0 48 48"><rect width="48" height="48" rx="15" fill="#073B4C"/><path d="M9 38Q10 30 17 29" fill="none" stroke="#06B6B4" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 5"/><polygon points="12,25 37,11 28,37 22,28" fill="#FFD166"/><polyline points="22,28 37,11" fill="none" stroke="#073B4C" stroke-width="2"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></symbol>
+  <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- 01 · Announcement bar -->
+<div class="announce" role="region" aria-label="Announcement">
+  <svg class="icon" aria-hidden="true"><use href="#i-plane"/></svg>
+  <p data-config="announcement">YOUR NEXT ADVENTURE STARTS HERE — EXPLORE THE WORLD</p>
+  <svg class="icon" aria-hidden="true"><use href="#i-plane"/></svg>
+</div>
+
+<!-- 02 · Header -->
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a class="logo" href="#home" aria-label="AEROTRIP home">
+      <svg class="logo__mark" aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="logo__text" data-config="brand.logoText">AEROTRIP</span>
+    </a>
+
+    <nav class="nav__menu" id="primaryNav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#home" data-nav="home">Home</a></li>
+        <li><a class="nav__link" href="#destinations" data-nav="destinations">Destinations</a></li>
+        <li><a class="nav__link" href="#experiences" data-nav="experiences">Experiences</a></li>
+        <li><a class="nav__link" href="#about" data-nav="about">About Us</a></li>
+        <li class="nav__mobile-cta"><a class="btn btn--ocean" href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav__actions">
+      <a class="btn btn--ocean nav__cta" href="#contact">Contact Us</a>
+      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
+        <svg class="icon icon--open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon--close" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 03 · Hero -->
+  <section class="hero" id="home" data-section="home" aria-labelledby="hero-title">
+    <div class="hero__media">
+      <img class="hero__img" src="assets/images/hero.svg" width="1600" height="1000" fetchpriority="high" decoding="async"
+           alt="Tropical bay at sunset with layered turquoise mountains, a sailboat and palm trees"
+           data-config-src="hero.image" data-config-alt="hero.imageAlt">
+    </div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <svg class="hero__route" viewBox="0 0 900 600" aria-hidden="true" focusable="false">
+      <path class="hero__route-path" d="M20 560 C 220 540, 260 300, 470 330 S 700 90, 870 60" fill="none" stroke="#FFD166" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round"/>
+      <g transform="translate(846 28) rotate(8)" fill="#FFD166"><use href="#i-plane" width="46" height="46"/></g>
+    </svg>
+
+    <div class="container hero__content">
+      <p class="hero__label hero-in" style="--d:.15s" data-config="hero.label">DISCOVER THE WORLD WITH AEROTRIP</p>
+      <h1 class="hero__title hero-in" style="--d:.3s" id="hero-title" data-config="hero.heading">THE WORLD IS YOURS TO EXPLORE.</h1>
+      <p class="hero__desc hero-in" style="--d:.5s" data-config="hero.description">From breathtaking mountain escapes to peaceful tropical destinations, discover journeys that become unforgettable memories.</p>
+      <div class="hero__cta hero-in" style="--d:.65s">
+        <a class="btn btn--sun btn--lg" href="#destinations"><span data-config="hero.primaryCta">EXPLORE DESTINATIONS</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        <a class="btn btn--glass btn--lg" href="#experiences"><span data-config="hero.secondaryCta">DISCOVER EXPERIENCES</span></a>
+      </div>
+    </div>
+
+    <a class="hero__scroll" href="#about" aria-label="Scroll to the introduction"><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></a>
+  </section>
+
+  <!-- 04 · Introduction -->
+  <section class="intro section" id="about" data-section="about" aria-labelledby="intro-title">
+    <div class="container intro__grid">
+      <div class="intro__text reveal">
+        <h2 class="section-title" id="intro-title" data-config="intro.heading">NOT JUST A TRIP. AN EXPERIENCE.</h2>
+        <p class="lead" data-config="intro.description">Every destination has a story waiting to be discovered. At AEROTRIP, we bring together inspiring places, exciting experiences and memorable journeys to help you explore the world differently.</p>
+        <p class="intro__note" data-config="intro.brandNote">We are a travel brand for young travellers, couples, families and anyone who gets restless looking at a map. Pick a place, pick a pace, and we'll help you make it a story worth telling.</p>
+        <ul class="pillars" id="introPillars"></ul>
+      </div>
+      <div class="intro__media">
+        <div class="intro__arch img-reveal reveal">
+          <img src="assets/images/intro-main.svg" width="1600" height="1000" loading="lazy" decoding="async" alt="A hiker on a ridge looking over layered snow-capped mountains at sunrise" data-config-src="intro.image" data-config-alt="intro.imageAlt">
+        </div>
+        <div class="intro__round img-reveal reveal" style="--d:.15s">
+          <img src="assets/images/intro-small.svg" width="1600" height="1000" loading="lazy" decoding="async" alt="Palm-fringed beach with a sailboat on turquoise water" data-config-src="intro.image2" data-config-alt="intro.image2Alt">
+        </div>
+        <svg class="intro__stamp" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+          <defs><path id="stampCircle" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"/></defs>
+          <circle cx="100" cy="100" r="98" fill="#FFD166"/>
+          <text class="stamp__text"><textPath href="#stampCircle" startOffset="0">EXPLORE · DISCOVER · WANDER · REPEAT · </textPath></text>
+          <g transform="translate(76 76)" fill="#073B4C"><use href="#i-plane" width="48" height="48"/></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 · Popular destinations -->
+  <section class="destinations section" id="destinations" data-section="destinations" aria-labelledby="dest-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 class="section-title" id="dest-title" data-config="sections.destinations.heading">PLACES THAT TAKE YOUR BREATH AWAY.</h2>
+        <div class="filter-bar" id="destFilter" hidden>
+          <p id="destFilterLabel" role="status"></p>
+          <button type="button" class="chip-btn" id="destFilterClear">Show all <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+        </div>
+      </div>
+      <div class="dest-grid" id="destGrid"></div>
+    </div>
+  </section>
+
+  <!-- 06 · Experiences -->
+  <section class="experiences section" id="experiences" data-section="experiences" aria-labelledby="exp-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 class="section-title" id="exp-title" data-config="sections.experiences.heading">FIND YOUR KIND OF ADVENTURE.</h2>
+      </div>
+      <div class="exp-list" id="expList"></div>
+    </div>
+  </section>
+
+  <!-- 07 · Featured campaign -->
+  <section class="campaign" id="campaign" data-section="experiences" aria-labelledby="campaign-title">
+    <img class="campaign__img" src="assets/images/campaign.svg" width="1600" height="1000" loading="lazy" decoding="async"
+         alt="Vivid sunset over the sea with a sailboat and palm silhouettes" data-config-src="campaign.image" data-config-alt="campaign.imageAlt">
+    <div class="campaign__overlay" aria-hidden="true"></div>
+    <div class="container campaign__content reveal">
+      <p class="campaign__label" data-config="campaign.label">SEASONAL TRAVEL COLLECTION</p>
+      <h2 class="campaign__title" id="campaign-title" data-config="campaign.heading">CHASE SUNSETS. COLLECT MEMORIES.</h2>
+      <p class="campaign__desc" data-config="campaign.description">Explore handpicked destinations and discover your next unforgettable escape.</p>
+      <a class="btn btn--sun btn--lg" id="campaignCta" href="#destinations"><span data-config="campaign.cta">EXPLORE THE COLLECTION</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    </div>
+  </section>
+
+  <!-- 08 · Why AEROTRIP -->
+  <section class="why section" id="why" data-section="about" aria-labelledby="why-title">
+    <div class="container why__grid">
+      <div class="why__head reveal">
+        <h2 class="section-title" id="why-title" data-config="sections.why.heading">WHY TRAVEL WITH AEROTRIP?</h2>
+        <svg class="why__trail" viewBox="0 0 300 120" aria-hidden="true" focusable="false"><path d="M6 100 C 70 100, 70 20, 140 40 S 230 100, 280 24" fill="none" stroke="#06B6B4" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round"/><g transform="translate(262 4) rotate(20)" fill="#073B4C"><use href="#i-plane" width="30" height="30"/></g></svg>
+      </div>
+      <ul class="benefits" id="benefitList"></ul>
+    </div>
+  </section>
+
+  <!-- 09 · Traveller stories -->
+  <section class="stories section" id="stories" data-section="about" aria-labelledby="stories-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 class="section-title" id="stories-title" data-config="sections.stories.heading">MEMORIES THAT LAST FOREVER.</h2>
+      </div>
+      <div class="stories__grid" id="storyGrid"></div>
+      <p class="stories__note" data-config="sections.stories.disclaimer">Traveller stories shown here are fictional, illustrative sample content.</p>
+    </div>
+  </section>
+
+  <!-- 10 · Gallery -->
+  <section class="gallery section" id="gallery" data-section="destinations" aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 class="section-title" id="gallery-title" data-config="sections.gallery.heading">THE WORLD THROUGH A TRAVELLER'S EYE.</h2>
+      </div>
+      <div class="gallery__grid" id="galleryGrid"></div>
+    </div>
+  </section>
+</main>
+
+<!-- 12 · Footer -->
+<footer class="site-footer" id="contact" data-section="" aria-labelledby="footer-title">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="logo logo--light" href="#home" aria-label="AEROTRIP home">
+          <svg class="logo__mark" aria-hidden="true"><use href="#i-logo"/></svg>
+          <span class="logo__text" data-config="brand.logoText">AEROTRIP</span>
+        </a>
+        <h2 class="sr-only" id="footer-title">Contact and site links</h2>
+        <p data-config="brand.footerDescription">AEROTRIP is a modern travel brand built for people who collect moments, not things.</p>
+        <ul class="contact-list" id="contactList"></ul>
+      </div>
+
+      <nav class="footer__col" aria-label="Explore">
+        <h3>EXPLORE</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#experiences">Experiences</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Destinations by region">
+        <h3>DESTINATIONS</h3>
+        <ul>
+          <li><a href="#destinations" data-filter="asia">Asia</a></li>
+          <li><a href="#destinations" data-filter="europe">Europe</a></li>
+          <li><a href="#destinations" data-filter="islands">Islands</a></li>
+          <li><a href="#destinations" data-filter="adventure">Adventure</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Information">
+        <h3>INFORMATION</h3>
+        <ul>
+          <li><a href="#contact" id="contactLink">Contact Us</a></li>
+          <li><button type="button" class="link-btn" data-legal="privacy">Privacy Policy</button></li>
+          <li><button type="button" class="link-btn" data-legal="terms">Terms and Conditions</button></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h3>FOLLOW US</h3>
+        <ul id="socialList"></ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p data-config="brand.copyright">© 2026 AEROTRIP. ALL RIGHTS RESERVED.</p>
+    </div>
+  </div>
+  <div class="footer__word" aria-hidden="true" data-config="brand.logoText">AEROTRIP</div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
+
+<!-- Destination details dialog -->
+<dialog class="dialog" id="destDialog" aria-labelledby="destDialogTitle">
+  <div class="dialog__inner dialog__inner--dest">
+    <button class="dialog__close" type="button" data-close aria-label="Close destination details"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="dialog__media"><img id="destDialogImg" src="assets/images/dest-bali.svg" alt="" width="1600" height="1000"></div>
+    <div class="dialog__content">
+      <p class="dialog__eyebrow" id="destDialogCountry"></p>
+      <h3 class="dialog__title" id="destDialogTitle"></h3>
+      <p id="destDialogText"></p>
+      <dl class="facts">
+        <div><dt>Best time to go</dt><dd id="destDialogBest"></dd></div>
+        <div><dt>Ideal for</dt><dd id="destDialogIdeal"></dd></div>
+      </dl>
+      <ul class="highlights" id="destDialogList"></ul>
+      <button class="btn btn--ocean" type="button" id="destDialogCta">Contact us about this trip</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- Legal / info dialog -->
+<dialog class="dialog" id="infoDialog" aria-labelledby="infoDialogTitle">
+  <div class="dialog__inner dialog__inner--info">
+    <button class="dialog__close" type="button" data-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="dialog__content">
+      <h3 class="dialog__title" id="infoDialogTitle"></h3>
+      <div id="infoDialogBody"></div>
+    </div>
+  </div>
+</dialog>
+
+<noscript><p class="noscript">JavaScript is needed to load the destination cards and gallery on this page.</p></noscript>
+
+<script src="js/config.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
